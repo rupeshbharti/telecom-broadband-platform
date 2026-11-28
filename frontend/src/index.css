@@ -2,6 +2,9 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+@layer base {
+  body {
+    @apply bg-[#FAFAFA] text-[#0A0A0A] antialiased selection:bg-[#0052FF] selection:text-white;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
 }
